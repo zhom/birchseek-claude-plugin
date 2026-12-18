@@ -1,0 +1,15 @@
+{
+  "name": "birchseek",
+  "description": "The BirchSeek plugin for Claude Code",
+  "owner": {
+    "name": "BirchSeek",
+    "url": "https://birchseek.com"
+  },
+  "plugins": [
+    {
+      "name": "birchseek",
+      "source": "./plugins/birchseek",
+      "description": "Connects the BirchSeek MCP server and teaches the agent the approval loop"
+    }
+  ]
+}

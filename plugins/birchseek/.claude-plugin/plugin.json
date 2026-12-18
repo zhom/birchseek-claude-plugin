@@ -1,0 +1,14 @@
+{
+  "name": "birchseek",
+  "displayName": "BirchSeek",
+  "version": "1.0.0",
+  "description": "Research keywords, write cited SEO articles, approve each gate and publish, from Claude Code",
+  "author": {
+    "name": "BirchSeek",
+    "url": "https://birchseek.com"
+  },
+  "homepage": "https://birchseek.com/docs/mcp-claude-code/",
+  "repository": "https://github.com/zhom/birchseek-claude-plugin",
+  "license": "MIT",
+  "keywords": ["seo", "mcp", "articles", "publishing"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "birchseek": {
+      "type": "http",
+      "url": "https://api.birchseek.com/v1/mcp"
+    }
+  }
+}
